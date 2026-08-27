@@ -16,7 +16,7 @@ Software Developer interested in Game, AI, and Web Development.
 - Photon Fusion 2 기반 멀티플레이 기능 구현
 - 싱글 / 멀티 플레이에 따라 달라지는 협동 플레이 개발
 
-→ [Repository](YOUR_LINK) · [Demo](YOUR_LINK)
+→ [Repository](https://github.com/TheVarco/TheVarco.git)
 
 ---
 
@@ -32,7 +32,7 @@ Software Developer interested in Game, AI, and Web Development.
 - 프로젝트 진행부터 최종 발표까지 전반적인 팀 진행 관리
 - MARU180 Final Day에서 결과물 발표
 
-→ [Repository](YOUR_LINK)
+→ [Repository](https://github.com/Team-Wego/SeolStudy-BE.git)
 
 ---
 
@@ -64,21 +64,28 @@ Software Developer interested in Game, AI, and Web Development.
 → [Repository](YOUR_LINK)
 
 ## 🛠 Tech Stack
-C#   Java   JavaScript   Python
-Unity   React   Node.js   MySQL
-Git   GitHub   Rider
 
-Languages
-C# · Java · JavaScript · Python
+### Languages
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-Game
-Unity · Photon Fusion
+### Game Development
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Photon Fusion](https://img.shields.io/badge/Photon%20Fusion-004480?style=flat-square)
 
-Web
-React · Node.js · MySQL
+### Web
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-Tools
-Git · GitHub · Rider
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Rider](https://img.shields.io/badge/Rider-000000?style=flat-square&logo=rider&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ## 📊 GitHub Stats
 
