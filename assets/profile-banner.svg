@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Taehoon Min developer profile</title>
+  <desc id="desc">A dark developer profile banner featuring game, artificial intelligence, and web development.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#10172a"/>
+      <stop offset="1" stop-color="#07111e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".52" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="blueGlow">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#background)"/>
+  <circle cx="1040" cy="40" r="310" fill="url(#purpleGlow)"/>
+  <circle cx="140" cy="420" r="310" fill="url(#blueGlow)"/>
+  <path d="M0 340C220 290 330 390 540 338s340-145 660-65v147H0Z" fill="#111a30" opacity=".72"/>
+  <g opacity=".16" stroke="#94a3b8">
+    <path d="M0 72h1200M0 140h1200M0 208h1200M0 276h1200M0 344h1200"/>
+    <path d="M80 0v420M188 0v420M296 0v420M404 0v420M512 0v420M620 0v420M728 0v420M836 0v420M944 0v420M1052 0v420M1160 0v420"/>
+  </g>
+
+  <g transform="translate(74 76)">
+    <rect width="138" height="34" rx="17" fill="#172033" stroke="#334155"/>
+    <circle cx="22" cy="17" r="5" fill="#34d399"/>
+    <text x="36" y="22" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">HELLO, WORLD</text>
+    <text x="0" y="112" fill="#f8fafc" font-family="Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="1">TAEHOON MIN</text>
+    <rect y="131" width="488" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="0" y="184" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="24">Software Developer</text>
+    <text x="0" y="224" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.3">GAME SYSTEMS  ·  AI × HARDWARE  ·  WEB</text>
+    <text x="0" y="274" fill="#8492a8" font-family="Arial, sans-serif" font-size="16">Building, testing, and learning through real projects.</text>
+  </g>
+
+  <g transform="translate(780 78)" filter="url(#shadow)">
+    <rect width="338" height="258" rx="22" fill="#0d1527" stroke="#334155" stroke-width="2"/>
+    <rect width="338" height="38" rx="22" fill="#172033"/>
+    <rect y="20" width="338" height="18" fill="#172033"/>
+    <circle cx="23" cy="19" r="5" fill="#fb7185"/>
+    <circle cx="41" cy="19" r="5" fill="#fbbf24"/>
+    <circle cx="59" cy="19" r="5" fill="#34d399"/>
+    <text x="26" y="82" fill="#64748b" font-family="Consolas, monospace" font-size="16">01</text>
+    <text x="64" y="82" fill="#c084fc" font-family="Consolas, monospace" font-size="16">const</text>
+    <text x="118" y="82" fill="#e2e8f0" font-family="Consolas, monospace" font-size="16">developer = {</text>
+    <text x="26" y="118" fill="#64748b" font-family="Consolas, monospace" font-size="16">02</text>
+    <text x="84" y="118" fill="#7dd3fc" font-family="Consolas, monospace" font-size="16">name:</text>
+    <text x="142" y="118" fill="#fde68a" font-family="Consolas, monospace" font-size="16">'Taehoon'</text>
+    <text x="26" y="154" fill="#64748b" font-family="Consolas, monospace" font-size="16">03</text>
+    <text x="84" y="154" fill="#7dd3fc" font-family="Consolas, monospace" font-size="16">focus:</text>
+    <text x="151" y="154" fill="#fde68a" font-family="Consolas, monospace" font-size="16">'interaction'</text>
+    <text x="26" y="190" fill="#64748b" font-family="Consolas, monospace" font-size="16">04</text>
+    <text x="84" y="190" fill="#7dd3fc" font-family="Consolas, monospace" font-size="16">mode:</text>
+    <text x="142" y="190" fill="#fde68a" font-family="Consolas, monospace" font-size="16">'keep learning'</text>
+    <text x="26" y="226" fill="#64748b" font-family="Consolas, monospace" font-size="16">05</text>
+    <text x="64" y="226" fill="#e2e8f0" font-family="Consolas, monospace" font-size="16">};</text>
+  </g>
+</svg>
