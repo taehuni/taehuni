@@ -47,7 +47,7 @@ Software Developer interested in Game, AI, and Web Development.
 - AI와 하드웨어 간 기능 연결
 - 짧은 개발 기간 안에 프로토타입 구현
 
-→ [Repository](YOUR_LINK)
+→ [Repository](https://github.com/taehuni/Canary.git)
 
 ---
 
