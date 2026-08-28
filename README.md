@@ -61,7 +61,7 @@ Software Developer interested in Game, AI, and Web Development.
 - 한국어 / 영어 지원
 - 지하철 및 관광지 데이터 관리
 
-→ [Repository](YOUR_LINK)
+→ [Repository](https://github.com/taehuni/SkyLiner.git)
 
 ## 🛠 Tech Stack
 
