@@ -1,25 +1,8 @@
-<div align="center">
+![민태훈](assets/profile-banner.svg)
 
-![Taehoon Min — Software Developer](assets/profile-banner.svg)
+# 민태훈
 
-# 안녕하세요, 민태훈입니다 👋
-
-게임 시스템, 웹 서비스, AI와 하드웨어의 상호작용을 프로젝트로 경험하고 있는 개발자입니다.
-
-[![Profile](https://img.shields.io/badge/GitHub-taehuni-181717?style=flat-square&logo=github)](https://github.com/taehuni)
-![Focus](https://img.shields.io/badge/Focus-Game_·_AI_·_Web-6366f1?style=flat-square)
-![Learning](https://img.shields.io/badge/Approach-Build_·_Test_·_Learn-0ea5e9?style=flat-square)
-
-</div>
-
----
-
-## About Me
-
-- Unity와 C#으로 플레이어 시스템과 멀티플레이 기능을 구현했습니다.
-- React, Node.js, Express, MySQL을 사용한 웹 팀 프로젝트를 경험했습니다.
-- AI 에이전트의 행동을 물리 장치로 확인하는 하드웨어 프로토타입을 만들었습니다.
-- 완성된 결과뿐 아니라 구현 범위와 한계, 다음에 개선할 점까지 기록하려고 합니다.
+“이런 것도 만들 수 있을까?”라는 생각이 들면 작은 기능부터 직접 만들어봅니다. 게임에서는 플레이어가 세상과 상호작용하는 방식을, 하드웨어에서는 사람이 AI의 행동을 확인하는 방식을 실험했습니다.
 
 ## Featured Projects
 
@@ -88,7 +71,7 @@
 
 **상태:** Incomplete / Archived
 
-- 지하철 경로와 관광지 정보 탐색
+- 두 노선의 역별 시간표와 주변 장소 조회
 - Google Places API 연동 경험
 - 프론트엔드·백엔드·DB 연결 과정 경험
 
