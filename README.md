@@ -1,4 +1,4 @@
-![민태훈](assets/profile-banner.svg)
+![민태훈](assets/profile-banner.png)
 
 # 민태훈
 
