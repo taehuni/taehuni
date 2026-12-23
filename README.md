@@ -20,13 +20,6 @@
 
 멘티가 학습지 사진을 제출하면 멘토가 대시보드에서 확인하고 피드백을 남깁니다.
 
-<p align="center">
-  <a href="assets/seolstudy/mentor.png"><img src="assets/seolstudy/mentor.png" width="74%" alt="멘토 대시보드에서 확인하는 과제 진척도와 피드백 대기 목록"></a>
-  <a href="assets/seolstudy/mentee.png"><img src="assets/seolstudy/mentee.png" width="22%" alt="멘티 플래너에 표시된 필수·자율 과제와 공부 시간"></a>
-</p>
-
-<sub>멘토 대시보드 · 멘티 플래너 | Vue 화면을 예시 데이터로 렌더링했습니다. 이미지를 누르면 확대됩니다.</sub>
-
 **[프론트엔드 · 화면 흐름](https://github.com/Team-Wego/SeolStudy-FE#readme)**　·　**[백엔드 · API와 설계](https://github.com/Team-Wego/SeolStudy-BE#readme)**
 
 **PM** · 팀과 핵심 기능을 정하고 개발 일정을 조율한 뒤 최종 발표를 맡았습니다.  
