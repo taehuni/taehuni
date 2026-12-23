@@ -119,10 +119,14 @@
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Last Shelter
+### 🛡️ [Last Shelter](https://github.com/taehuni/LastShelter-Portfolio#readme)
 
-**팀 프로젝트**  
-소스 코드 비공개
+**생존 디펜스 · 팀 프로젝트**  
+이어하기는 저장한 순간으로, 패배 후 재도전은 그날 아침으로 돌아갑니다.
+
+`Unity 6` `C#`
+
+[저장과 재도전 설계](https://github.com/taehuni/LastShelter-Portfolio#readme)
 
 </td>
 </tr>
