@@ -36,14 +36,14 @@
 
 **현재 개발 중** · 팀 프로젝트
 
-### 🍸 Beatender · 바텐더 게임
+### 🍸 [Beatender](https://github.com/taehuni/Beatender#readme) · 바텐더 게임
 
 **게임 개발** · 재료 조합부터 음료를 만들어 손님에게 건네는 과정까지 구현하고 있습니다.  
 **팀 활동** · 인하대학교의 창업 지원을 받았고, 지금은 인스타그램에서 게임을 알리고 있습니다.
 
 ![Unity](https://img.shields.io/badge/Unity-213452?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-62469B?style=flat-square)
 
-**게임 소식** · [Instagram @beat_bartender](https://www.instagram.com/beat_bartender/)
+**[개발 포트폴리오](https://github.com/taehuni/Beatender#readme)** · [Instagram @beat_bartender](https://www.instagram.com/beat_bartender/)
 
 </td>
 </tr>
