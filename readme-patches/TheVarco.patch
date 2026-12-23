@@ -1,0 +1,258 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -4,7 +4,7 @@
+ 
+ # Escape the Cave
+ 
++**한 대의 잠수함을 함께 조종하며 심해 동굴을 탈출하는 1~4인 협동 생존 게임**
+-**한 대의 잠수함과 각자의 역할을 나눠, 심해 동굴을 탈출하는 1~4인 협동 생존 게임**
+ 
+ [![Status](https://img.shields.io/badge/status-development_build-0891b2?style=flat-square&labelColor=081a33)](#프로젝트-상태)
+ [![Unity](https://img.shields.io/badge/Unity-6000.3.18f1-000000?style=flat-square&logo=unity)](#실행-방법)
+@@ -31,135 +31,143 @@
+     G -->|탈출| H[엔딩]
+ ```
+ 
++## 두 사람이 동시에 같은 산소통을 집으면?
+-## 프로젝트 상태
+ 
++두 화면에서 모두 아이템을 가져간 것으로 보이면 이후 소유권과 사용 판정이 어긋납니다. 호스트가 먼저 승인한 한 명을 소유자로 기록하고, 각 기기는 그 플레이어의 손에 아이템을 붙입니다. 손이 움직일 때도 각 화면에서 손의 위치를 따라가게 했습니다.
+-> **Status: Team Development Build**
+->
+-> 저장소에는 핵심 게임플레이와 멀티플레이 시스템이 구현되어 있지만, 별도의 실행 파일이나 GitHub Release는 제공하지 않습니다. Unity 프로젝트를 직접 열고 Photon 설정을 준비해야 하며, 상용 출시가 완료된 게임으로 소개하지 않습니다.
+ 
++[아이템 소유권과 동기화 변경](https://github.com/TheVarco/TheVarco/commit/9241c42e0ff6ba40caaa1df8eb5270ee565ac459) · [카메라 회전과 시점 보정](https://github.com/TheVarco/TheVarco/commit/e9e8501a05f8b213c770cb6065e5a55d3d889960)
+-### 코드에서 확인된 구현 범위
+ 
++**두 클라이언트로 확인하기**　호스트와 게스트가 같은 아이템을 동시에 집은 뒤 양쪽 화면에서 소유자가 같은지, 이동할 때 아이템이 손을 따라가는지 확인합니다.
+-- Host, Client, Single 모드와 최대 4인 세션
+-- 대기방 플레이어 슬롯, 오프닝 재생, 네트워크 씬 전환 및 스폰 흐름
+-- 수중 이동과 잠수함 내부 걷기, 1·3인칭 카메라 전환
+-- 체력, 산소, 배고픔, 기절, 부활, 관전
+-- 맨손 포함 3슬롯 핫바(아이템 2칸)와 음식, 산소통, 총, 망치, 밧줄 등 상호작용 아이템
+-- 잠수함 탑승·조종, 선체 체력, 충돌 피해, 수리, 소나
+-- 상어·문어·성게·물고기와 회오리·환기구·낙석 위험 요소
+-- 체크포인트, 게임 결과, 인트로·엔딩 시네마틱
+ 
++## 프로젝트 상태
+-### 확인이 필요한 부분
+ 
++> **Status: Team Development Build**
++>
++> 저장소에는 핵심 게임플레이와 멀티플레이 시스템이 구현되어 있지만, 별도의 실행 파일이나 GitHub Release는 제공하지 않습니다. Unity 프로젝트를 직접 열고 Photon 설정을 준비해야 하며, 상용 출시가 완료된 게임으로 소개하지 않습니다.
+-- 저장소 기준 패키지 빌드와 배포본은 없음
+-- Photon App 설정과 네트워크 환경이 필요함
+-- Unity Play Mode에서의 전체 4인 플레이 흐름은 README 정리 과정에서 다시 검증하지 못함
+-- 일부 애니메이션·사운드와 세이브 관련 TODO가 코드에 남아 있음
+ 
++### 코드에서 확인된 구현 범위
+-## 핵심 시스템
+ 
++- Host, Client, Single 모드와 최대 4인 세션
++- 대기방 플레이어 슬롯, 오프닝 재생, 네트워크 씬 전환 및 스폰 흐름
++- 수중 이동과 잠수함 내부 걷기, 1·3인칭 카메라 전환
++- 체력, 산소, 배고픔, 기절, 부활, 관전
++- 맨손 포함 3슬롯 핫바(아이템 2칸)와 음식, 산소통, 총, 망치, 밧줄 등 상호작용 아이템
++- 잠수함 탑승·조종, 선체 체력, 충돌 피해, 수리, 소나
++- 상어·문어·성게·물고기와 회오리·환기구·낙석 위험 요소
++- 체크포인트, 게임 결과, 인트로·엔딩 시네마틱
+-| 영역 | 구현 내용 |
+-|---|---|
+-| 플레이어 | 수영·걷기 모드, 대시, 점프, 카메라, 상호작용 |
+-| 생존 | 체력·산소·배고픔 감소, 익사, 기절·부활, 관전 |
+-| 협동 | 아이템 전달, 구조용 밧줄, 팀원 부활, 무거운 물체 운반 |
+-| 잠수함 | 좌석별 조종 입력, 네트워크 물리, 충돌·선체 피해, 수리·소나 |
+-| 전투·위험 | 투사체 동기화, 적 상태 로직, 함정과 환경 장애물 |
+-| 게임 흐름 | 로비, 오프닝, 체크포인트, 결과 화면, 엔딩 |
+ 
++### 확인이 필요한 부분
+-## 멀티플레이 구조
+ 
++- 저장소 기준 패키지 빌드와 배포본은 없음
++- Photon App 설정과 네트워크 환경이 필요함
++- Unity Play Mode에서의 전체 4인 플레이 흐름은 README 정리 과정에서 다시 검증하지 못함
++- 일부 애니메이션·사운드와 세이브 관련 TODO가 코드에 남아 있음
+-Photon Fusion 2를 사용하며, 상태 권한을 가진 호스트가 주요 판정과 스폰을 처리합니다.
+ 
++## 핵심 시스템
+-- 플레이어 이동과 입력은 `NetworkInputData`를 통해 전달
+-- 체력·생존 스탯과 아이템 소유 상태는 네트워크 값으로 동기화
+-- 투사체와 구조용 밧줄의 판정은 호스트 중심으로 처리
+-- 접속·퇴장, 씬 전환, 플레이어 스폰을 `NetworkTestStarter`에서 관리
+-- UI는 네트워크 흐름과 분리해 이벤트를 받아 갱신
+ 
++| 영역 | 구현 내용 |
+-## 기본 조작
+-
+-아래 키는 현재 소스의 기본값이며, Unity Inspector 설정에 따라 달라질 수 있습니다.
+-
+-| 입력 | 동작 |
+ |---|---|
++| 플레이어 | 수영·걷기 모드, 대시, 점프, 카메라, 상호작용 |
++| 생존 | 체력·산소·배고픔 감소, 익사, 기절·부활, 관전 |
++| 협동 | 아이템 전달, 구조용 밧줄, 팀원 부활, 무거운 물체 운반 |
++| 잠수함 | 좌석별 조종 입력, 네트워크 물리, 충돌·선체 피해, 수리·소나 |
++| 전투·위험 | 투사체 동기화, 적 상태 로직, 함정과 환경 장애물 |
++| 게임 흐름 | 로비, 오프닝, 체크포인트, 결과 화면, 엔딩 |
+-| `W A S D` | 이동 / 잠수함 전후·회전 입력 |
+-| `Space` / `Left Ctrl` | 상승·하강, 걷기 모드에서는 점프 |
+-| `Shift` | 대시 |
+-| 마우스 | 시점 조작 |
+-| `V` | 1·3인칭 카메라 전환 |
+-| `E` | 상호작용·탑승·하차·부활 |
+-| `1` `2` `3` | 핫바 슬롯 선택 |
+-| 마우스 좌·우 클릭 | 아이템별 주·보조 행동 |
+-| `G` | 아이템 버리기 |
+-| `F` | 팀원에게 소모품 사용 |
+ 
++## 멀티플레이 구조
+-## 실행 방법
+ 
++Photon Fusion 2를 사용하며, 상태 권한을 가진 호스트가 주요 판정과 스폰을 처리합니다.
+-### 요구 환경
+ 
++- 플레이어 이동과 입력은 `NetworkInputData`를 통해 전달
++- 체력·생존 스탯과 아이템 소유 상태는 네트워크 값으로 동기화
++- 투사체와 구조용 밧줄의 판정은 호스트 중심으로 처리
++- 접속·퇴장, 씬 전환, 플레이어 스폰을 `NetworkTestStarter`에서 관리
++- UI는 네트워크 흐름과 분리해 이벤트를 받아 갱신
+-- Unity `6000.3.18f1`
+-- Git LFS
+-- Photon Fusion 2를 사용할 수 있는 Photon App 설정
+ 
++## 기본 조작
+-```bash
+-git lfs install
+-git clone https://github.com/TheVarco/TheVarco.git
+-```
+ 
++아래 키는 현재 소스의 기본값이며, Unity Inspector 설정에 따라 달라질 수 있습니다.
+-1. Unity Hub에서 저장소 루트를 프로젝트로 추가합니다.
+-2. Unity가 패키지와 LFS 에셋을 모두 가져올 때까지 기다립니다.
+-3. Photon Fusion 설정의 App ID와 접속 환경을 확인합니다.
+-4. `Assets/01.Scenes/IntroScene_final.unity`를 엽니다.
+-5. Play Mode에서 Single 또는 Host/Client 흐름을 시작합니다.
+ 
++| 입력 | 동작 |
++|---|---|
++| `W A S D` | 이동 / 잠수함 전후·회전 입력 |
++| `Space` / `Left Ctrl` | 상승·하강, 걷기 모드에서는 점프 |
++| `Shift` | 대시 |
++| 마우스 | 시점 조작 |
++| `V` | 1·3인칭 카메라 전환 |
++| `E` | 상호작용·탑승·하차·부활 |
++| `1` `2` `3` | 핫바 슬롯 선택 |
++| 마우스 좌·우 클릭 | 아이템별 주·보조 행동 |
++| `G` | 아이템 버리기 |
++| `F` | 팀원에게 소모품 사용 |
+-> 프로젝트 용량이 크고 일부 에셋이 Git LFS로 관리되므로 최초 열기와 임포트에 시간이 걸릴 수 있습니다.
+ 
++## 실행 방법
+-## 기술 스택
+ 
++### 요구 환경
+-![Unity](https://img.shields.io/badge/Unity_6-000000?style=flat-square&logo=unity&logoColor=white)
+-![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+-![Photon](https://img.shields.io/badge/Photon_Fusion_2-004480?style=flat-square)
+-![URP](https://img.shields.io/badge/URP-0f172a?style=flat-square)
+-![Cinemachine](https://img.shields.io/badge/Cinemachine-334155?style=flat-square)
+-![Unity AI Navigation](https://img.shields.io/badge/AI_Navigation-166534?style=flat-square)
+ 
++- Unity `6000.3.18f1`
++- Git LFS
++- Photon Fusion 2를 사용할 수 있는 Photon App 설정
+-## 프로젝트 구조
+ 
++```bash
++git lfs install
++git clone https://github.com/TheVarco/TheVarco.git
+-```text
+-Assets/
+-├── 01.Scenes/             # 인트로, 메인 게임, 엔딩 및 테스트 씬
+-├── 02.Scripts/
+-│   ├── Enemy/             # 적 상태와 전투 로직
+-│   ├── GameFlow/          # 체크포인트와 결과 흐름
+-│   ├── Item/              # 핫바와 상호작용 아이템
+-│   ├── Network/           # Photon 세션, 로비, 입력
+-│   ├── Player/            # 이동, 카메라, 생존, 부활
+-│   └── Submarine/         # 잠수함 조종, 체력, 수리, 소나
+-├── 03.Prefabs/
+-├── 04.Materials/
+-├── 08.Cinemachine/
+-└── 99.Resources/
+ ```
+ 
++1. Unity Hub에서 저장소 루트를 프로젝트로 추가합니다.
++2. Unity가 패키지와 LFS 에셋을 모두 가져올 때까지 기다립니다.
++3. Photon Fusion 설정의 App ID와 접속 환경을 확인합니다.
++4. `Assets/01.Scenes/IntroScene_final.unity`를 엽니다.
++5. Play Mode에서 Single 또는 Host/Client 흐름을 시작합니다.
+-## 개인 기여 — 민태훈
+-- 플레이어 수중 이동, 걷기 모드, 1·3인칭 카메라
+-- 상호작용, 핫바, 아이템, 산소·배고픔·체력 시스템
+-- Photon Fusion 기반 플레이어·스탯·아이템·투사체 동기화
+-- 기절·부활·관전과 구조용 밧줄·회오리 상호작용
+-- 방 생성, 대기방, 오프닝, 네트워크 씬 입장 흐름
+-- 멀티플레이에서 발생한 카메라·스폰·아이템 소유권·판정 문제 수정
+ 
++> 프로젝트 용량이 크고 일부 에셋이 Git LFS로 관리되므로 최초 열기와 임포트에 시간이 걸릴 수 있습니다.
+-## 개인 기여 - 최서영
+-- 상어·문어·물고기 같은 적 AI 상태와 공통 탐지·추적·타깃 선정 로직
+-- 잠수함 좌석별 조종, 선체 부위 피해와 수리, 소나, 선체 HUD
+-- 움직이는 잠수함 안에서 클라이언트 플레이어가 덜컹거리던 네트워크 물리 문제 해결
+-- 플레이어·적·잠수함·환경 요소를 대상으로 하는 체크포인트 저장·복원 구조 설계
+-- 멀티플레이와 싱글 모드를 같은 인터페이스로 처리하는 게임 흐름 브리지
+-- 낙석, 열수구 등 환경 위험 요소 패턴 시스템 및 파티클 시스템 적용
+-- 엔딩 시네마틱과 제작용 에디터 툴
+ 
++## 기술 스택
+-## Contributors
+ 
++![Unity](https://img.shields.io/badge/Unity_6-000000?style=flat-square&logo=unity&logoColor=white)
++![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
++![Photon](https://img.shields.io/badge/Photon_Fusion_2-004480?style=flat-square)
++![URP](https://img.shields.io/badge/URP-0f172a?style=flat-square)
++![Cinemachine](https://img.shields.io/badge/Cinemachine-334155?style=flat-square)
++![Unity AI Navigation](https://img.shields.io/badge/AI_Navigation-166534?style=flat-square)
++
++## 프로젝트 구조
++
++```text
++Assets/
++├── 01.Scenes/             # 인트로, 메인 게임, 엔딩 및 테스트 씬
++├── 02.Scripts/
++│   ├── Enemy/             # 적 상태와 전투 로직
++│   ├── GameFlow/          # 체크포인트와 결과 흐름
++│   ├── Item/              # 핫바와 상호작용 아이템
++│   ├── Network/           # Photon 세션, 로비, 입력
++│   ├── Player/            # 이동, 카메라, 생존, 부활
++│   └── Submarine/         # 잠수함 조종, 체력, 수리, 소나
++├── 03.Prefabs/
++├── 04.Materials/
++├── 08.Cinemachine/
++└── 99.Resources/
++```
++
++## 개인 기여 — 민태훈
++- 플레이어 수중 이동, 걷기 모드, 1·3인칭 카메라
++- 상호작용, 핫바, 아이템, 산소·배고픔·체력 시스템
++- Photon Fusion 기반 플레이어·스탯·아이템·투사체 동기화
++- 기절·부활·관전과 구조용 밧줄·회오리 상호작용
++- 방 생성, 대기방, 오프닝, 네트워크 씬 입장 흐름
++- 멀티플레이에서 발생한 카메라·스폰·아이템 소유권·판정 문제 수정
++
++## 개인 기여 - 최서영
++- 상어·문어·물고기 같은 적 AI 상태와 공통 탐지·추적·타깃 선정 로직
++- 잠수함 좌석별 조종, 선체 부위 피해와 수리, 소나, 선체 HUD
++- 움직이는 잠수함 안에서 클라이언트 플레이어가 덜컹거리던 네트워크 물리 문제 해결
++- 플레이어·적·잠수함·환경 요소를 대상으로 하는 체크포인트 저장·복원 구조 설계
++- 멀티플레이와 싱글 모드를 같은 인터페이스로 처리하는 게임 흐름 브리지
++- 낙석, 열수구 등 환경 위험 요소 패턴 시스템 및 파티클 시스템 적용
++- 엔딩 시네마틱과 제작용 에디터 툴
++
++## Contributors
++
+ - [cseo0dev](https://github.com/cseo0dev)
+ - [JoonyoungSeo](https://github.com/JoonyoungSeo)
+ - [taehuni](https://github.com/taehuni)
