@@ -119,10 +119,10 @@
 </td>
 <td width="50%" valign="top">
 
-### Last Shelter
+### 🛡️ Last Shelter
 
-**밤코낮코**  
-팀 프로젝트 · 소스 코드 비공개
+**팀 프로젝트**  
+소스 코드 비공개
 
 </td>
 </tr>
