@@ -119,20 +119,14 @@
 </td>
 <td width="50%" valign="top">
 
-### 🗺️ [CodeMap](https://github.com/taehuni/CodeMap)
+### Last Shelter
 
-**AI 프로젝트 기획 도우미**  
-기술 스택과 현재 작성 중인 문서 항목을 AI에 전달해 단계별로 답변을 받습니다.
-
-`React` `TypeScript` `Express`
-
-[AI 요청 처리 코드](https://github.com/taehuni/CodeMap/blob/master/Sever/src/routes/ai.ts)
+**밤코낮코**  
+팀 프로젝트 · 소스 코드 비공개
 
 </td>
 </tr>
 </table>
-
-**그 외 프로젝트**　·　Last Shelter
 
 <details>
 <summary><b>개발 과정과 코드 보기</b></summary>
@@ -162,12 +156,5 @@ TOYTHON 2026에서 세 명이 함께 만든 프로토타입입니다. 규칙 기
 도쿄 지하철 두 노선의 다음 열차와 주변 장소를 보여 주는 지도입니다. 역 정보가 없으면 후속 작업을 멈추고, 시간표 수집이 실패하면 오류를 기록한 뒤 환승 정보 생성을 이어 가도록 했습니다. 수집한 데이터의 번역에는 DeepL을 연동했습니다.
 
 [번역 기능](https://github.com/taehuni/SkyLiner/commit/83a6bbf54e1b5a9833b2e36b30c543d829004a15) · [구현 범위와 한계](https://github.com/taehuni/SkyLiner#readme)
-
-</details>
-
-<details>
-<summary><b>개발 도구 더 보기</b></summary>
-
-- **[Vibe Coding Skill Kit](https://github.com/taehuni/vibe-coding-skill-kit#readme)** · 공개 스킬 10개를 모아 과제 파악부터 구현과 검증까지 각 단계에서 언제 쓰면 좋은지 정리했습니다.
 
 </details>
