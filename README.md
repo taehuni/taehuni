@@ -23,8 +23,9 @@
 
 ### 🍸 Beatender · 현재 개발 중
 
-재료를 조합해 음료를 만들고 손님에게 내어 주는 바텐더 게임입니다.  
-Unity로 재료 관리와 음료 제조·제공 기능을 개발하고, [인스타그램 @beat_bartender](https://www.instagram.com/beat_bartender/)에서 게임을 소개하고 있습니다.
+인하대학교의 창업지원을 받아 팀과 함께 바텐더 게임을 만들고 있습니다.  
+Unity로 재료를 조합해 음료를 만들고 손님에게 내어 주는 기능을 개발합니다.  
+[인스타그램 @beat_bartender](https://www.instagram.com/beat_bartender/)에서 게임을 소개하고 있습니다.
 
 ## 다른 프로젝트
 
