@@ -1,0 +1,33 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -19,14 +19,18 @@
+ 
+ </div>
+ 
++**백엔드에서 볼 두 가지 흐름**　·　[과제 제출부터 피드백까지](#화면과-api의-연결)　·　[학생별 메모 저장](#학생별-메모-저장)
+-## 서비스 화면
+ 
++멘토가 학생을 바꿀 때는 해당 학생의 메모를 불러옵니다. 내용을 고친 뒤 입력란을 벗어나면 화면에서 변경 여부를 확인하고, 서버는 수정한 메모와 학생 정보를 한 번에 돌려줍니다.
++
++## 서비스 화면
++
+ <p align="center">
+   <a href="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentor.png"><img src="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentor.png" width="74%" alt="멘토 대시보드의 학생별 과제 진척도와 피드백 대기 목록"></a>
+   <a href="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentee.png"><img src="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentee.png" width="22%" alt="멘티 플래너의 필수 과제와 공부 시간표"></a>
+ </p>
+ 
++오른쪽에서 멘티가 제출한 **수열의 합 연습문제**가 왼쪽 멘토의 **피드백 작성 필요** 목록에 나타납니다. 아래에서 이 과제를 처리하는 화면과 API를 함께 볼 수 있습니다.
+-멘티가 플래너에서 완료한 **수열의 합 연습문제**가 멘토 대시보드의 **피드백 작성 필요** 목록에 표시됩니다.
+ 
+ <sub>왼쪽은 멘토 대시보드, 오른쪽은 멘티 플래너입니다. Vue 컴포넌트를 예시 데이터로 실행한 뒤 HTML과 CSS를 별도로 렌더링한 이미지입니다. 실제 브라우저와 일부 차이가 있을 수 있습니다.</sub>
+ 
+@@ -66,7 +70,7 @@
+ | [@pilltong22](https://github.com/pilltong22) | 공부 시간 기록, 과목별 학습 현황, 과제 결과 업로드 | [공부 시간 #20](https://github.com/Team-Wego/SeolStudy-BE/pull/20) · [현황 #35](https://github.com/Team-Wego/SeolStudy-BE/pull/35) · [제출 #37](https://github.com/Team-Wego/SeolStudy-BE/pull/37) |
+ | [@taehuni](https://github.com/taehuni) · 민태훈 | 로그인, 회원 정보 조회·수정, 학생별 메모 조회·수정 (API 5개) | [로그인 #10](https://github.com/Team-Wego/SeolStudy-BE/pull/10) · [회원 정보 #22](https://github.com/Team-Wego/SeolStudy-BE/pull/22) · [메모 #48](https://github.com/Team-Wego/SeolStudy-BE/pull/48) |
+ 
++## 학생별 메모 저장
+-## 구현 사례 · 학생별 메모는 언제 저장될까?
+ 
+ 멘토가 [학생 상세](https://github.com/Team-Wego/SeolStudy-FE/blob/develop/src/apps/mentor/views/MenteeDetailView.vue)를 열거나 다른 학생으로 전환하면 해당 학생의 메모를 불러옵니다. 과제 피드백과 별도로 학생별 메모를 관리합니다.
+ 
