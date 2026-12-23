@@ -104,7 +104,35 @@
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏰 [탁탁성](https://github.com/taehuni/TakTakCanstle)
+
+**타자로 성을 공격하는 게임**  
+혼자 할 때는 바로 시작하고, 멀티플레이에 들어갈 때 로그인을 확인합니다.
+
+`React` `Firebase` `Socket.IO`
+
+[로그인 처리 변경](https://github.com/taehuni/TakTakCanstle/commit/54b3a5a6e25ea869ced0cb7dc6722359a2e262ac)
+
+</td>
+<td width="50%" valign="top">
+
+### 🗺️ [CodeMap](https://github.com/taehuni/CodeMap)
+
+**AI 프로젝트 기획 도우미**  
+기술 스택과 현재 작성 중인 문서 항목을 AI에 전달해 단계별로 답변을 받습니다.
+
+`React` `TypeScript` `Express`
+
+[AI 요청 처리 코드](https://github.com/taehuni/CodeMap/blob/master/Sever/src/routes/ai.ts)
+
+</td>
+</tr>
 </table>
+
+**그 외 프로젝트**　·　Last Shelter
 
 <details>
 <summary><b>개발 과정과 코드 보기</b></summary>
@@ -134,5 +162,12 @@ TOYTHON 2026에서 세 명이 함께 만든 프로토타입입니다. 규칙 기
 도쿄 지하철 두 노선의 다음 열차와 주변 장소를 보여 주는 지도입니다. 역 정보가 없으면 후속 작업을 멈추고, 시간표 수집이 실패하면 오류를 기록한 뒤 환승 정보 생성을 이어 가도록 했습니다. 수집한 데이터의 번역에는 DeepL을 연동했습니다.
 
 [번역 기능](https://github.com/taehuni/SkyLiner/commit/83a6bbf54e1b5a9833b2e36b30c543d829004a15) · [구현 범위와 한계](https://github.com/taehuni/SkyLiner#readme)
+
+</details>
+
+<details>
+<summary><b>개발 도구 더 보기</b></summary>
+
+- **[Vibe Coding Skill Kit](https://github.com/taehuni/vibe-coding-skill-kit#readme)** · 공개 스킬 10개를 모아 과제 파악부터 구현과 검증까지 각 단계에서 언제 쓰면 좋은지 정리했습니다.
 
 </details>
