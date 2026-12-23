@@ -3,11 +3,21 @@
 # 민태훈 · Taehun Min
 
 “이런 것도 만들 수 있을까?”라는 생각이 들면 작은 기능부터 직접 만들어 봅니다.  
-학습 코칭 서비스에서는 팀의 개발 범위를 정하고 회원 API를 만들었습니다. 협동 게임에서는 두 플레이어가 동시에 집은 아이템을 한 명만 가져가도록 구현했습니다.
+운동 코칭 서비스와 학습 플랫폼에서 팀의 개발 범위를 정하고 직접 API를 구현했습니다. Unity 협동 게임에서는 플레이어의 움직임과 아이템 상태를 여러 기기에서 동기화했습니다.
 
 **팀과 함께 제품을 만들고 개선할 인턴 기회를 찾고 있습니다.**
 
 ## 대표 프로젝트
+
+### [CrewFit](https://github.com/taehuni/CrewFit#readme) · 운동 기록과 AI 코칭
+
+**2인 캡스톤 · PM · 백엔드 및 DB 설계**　 `React` `Node.js` `Supabase` `PostgreSQL`
+
+운동과 식단을 기록하고 목표에 맞춰 코칭을 받는 서비스입니다. 요구사항과 역할을 정리하고, 두 사람이 나눠 개발할 수 있도록 공통 화면 구조와 API를 설계했습니다.
+
+**지난 코칭을 읽을 때마다 AI를 다시 호출해야 할까?** 화면에서는 저장된 답변을 먼저 보여주고, 사용자가 요청할 때만 생성을 시도하도록 구현했습니다. 입력과 모델이 같으면 기존 답변을 재사용하고, 동시에 들어온 요청은 한 서버 안에서 하나의 작업으로 처리합니다.
+
+[설계 결정](https://github.com/taehuni/CrewFit/blob/render_test/docs/architecture/decisions.md) · [코칭 로직](https://github.com/taehuni/CrewFit/blob/render_test/server/services/feedback.js) · [중복 요청 테스트](https://github.com/taehuni/CrewFit/blob/render_test/server/services/feedback.test.js) · [최신 구현](https://github.com/taehuni/CrewFit/tree/render_test)
 
 ### [설스터디](https://github.com/Team-Wego/SeolStudy-BE) · 학습 코칭 서비스
 
