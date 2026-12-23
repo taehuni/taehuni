@@ -10,22 +10,40 @@
 
 </div>
 
-## 📚 [설스터디](https://github.com/Team-Wego/SeolStudy-BE) · 수능 학습 코칭 플랫폼
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 
-**제4회 Blaybus MVP 개발 해커톤 · 10일 · PM & 백엔드**
+**대표 프로젝트** · 제4회 Blaybus MVP 개발 해커톤 · 10일
 
-멘토가 학생별 학습 계획과 과제 진행 상황을 확인하고 메모를 남기는 서비스입니다.
+### 📚 [설스터디](https://github.com/Team-Wego/SeolStudy-BE) · 수능 학습 코칭 플랫폼
 
-- **PM** · 팀과 함께 핵심 기능을 추리고 개발 일정을 조율한 뒤 최종 발표를 맡았습니다.
-- **백엔드** · [로그인](https://github.com/Team-Wego/SeolStudy-BE/commit/27cbbb5ee1cc2473a28f477f6abf3584b4fe002a), [회원 정보 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/f63ebabc3c185553d3d2e0e81a2a4efa2300cd30), [학생별 메모 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/a9da4c0c716d41bb87ae3d161b06cff50558124e)을 위한 API 5개를 구현했습니다.
+**PM** · 팀과 기능 우선순위를 정하고, 일정을 조율해 최종 발표까지 맡았습니다.  
+**백엔드** · 로그인, 회원 정보 조회·수정, 멘토의 학생별 메모 관리를 위한 **API 5개**를 구현했습니다.
 
 ![Java 17](https://img.shields.io/badge/Java_17-213452?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397840?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-475569?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-326589?style=flat-square&logo=mysql&logoColor=white)
 
-### 🍸 Beatender · 현재 개발 중
+**구현 코드** · [로그인](https://github.com/Team-Wego/SeolStudy-BE/commit/27cbbb5ee1cc2473a28f477f6abf3584b4fe002a) · [회원 정보 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/f63ebabc3c185553d3d2e0e81a2a4efa2300cd30) · [학생별 메모 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/a9da4c0c716d41bb87ae3d161b06cff50558124e)
 
-팀과 함께 개발 중인 바텐더 게임으로, 인하대학교의 창업 지원을 받았습니다.  
-Unity로 재료를 조합해 음료를 만들고 손님에게 내어 주는 기능을 개발하고 있습니다.  
-[인스타그램 @beat_bartender](https://www.instagram.com/beat_bartender/)에서 게임을 소개하고 있습니다.
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+**현재 개발 중** · 팀 프로젝트
+
+### 🍸 Beatender · 바텐더 게임
+
+**게임 개발** · 재료 조합부터 음료를 만들어 손님에게 건네는 과정까지 구현하고 있습니다.  
+**팀 활동** · 인하대학교의 창업 지원을 받았고, 지금은 인스타그램에서 게임을 알리고 있습니다.
+
+![Unity](https://img.shields.io/badge/Unity-213452?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-62469B?style=flat-square)
+
+**게임 소식** · [Instagram @beat_bartender](https://www.instagram.com/beat_bartender/)
+
+</td>
+</tr>
+</table>
 
 ## 다른 프로젝트
 
