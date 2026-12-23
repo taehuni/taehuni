@@ -16,14 +16,25 @@
 
 **대표 프로젝트** · 제4회 Blaybus MVP 개발 해커톤 · 10일
 
-### 📚 [설스터디](https://github.com/Team-Wego/SeolStudy-BE) · 수능 학습 코칭 플랫폼
+### 📚 설스터디 · 수능 학습 코칭 플랫폼
 
-**PM** · 팀과 기능 우선순위를 정하고, 일정을 조율해 최종 발표까지 맡았습니다.  
+멘티가 학습지 사진을 제출하면 멘토가 대시보드에서 확인하고 피드백을 남깁니다.
+
+<p align="center">
+  <a href="assets/seolstudy/mentor.png"><img src="assets/seolstudy/mentor.png" width="74%" alt="멘토 대시보드에서 확인하는 과제 진척도와 피드백 대기 목록"></a>
+  <a href="assets/seolstudy/mentee.png"><img src="assets/seolstudy/mentee.png" width="22%" alt="멘티 플래너에 표시된 필수·자율 과제와 공부 시간"></a>
+</p>
+
+<sub>멘토 대시보드 · 멘티 플래너 | Vue 화면을 예시 데이터로 렌더링했습니다. 이미지를 누르면 확대됩니다.</sub>
+
+**[프론트엔드 · 화면 흐름](https://github.com/Team-Wego/SeolStudy-FE#readme)**　·　**[백엔드 · API와 설계](https://github.com/Team-Wego/SeolStudy-BE#readme)**
+
+**PM** · 팀과 핵심 기능을 정하고 개발 일정을 조율한 뒤 최종 발표를 맡았습니다.  
 **백엔드** · 로그인, 회원 정보 조회·수정, 멘토의 학생별 메모 관리를 위한 **API 5개**를 구현했습니다.
 
-![Java 17](https://img.shields.io/badge/Java_17-213452?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397840?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-475569?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-326589?style=flat-square&logo=mysql&logoColor=white)
+![Vue 3](https://img.shields.io/badge/Vue_3-18765C?style=flat-square&logo=vuedotjs&logoColor=white) ![Java 17](https://img.shields.io/badge/Java_17-213452?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397840?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-475569?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-326589?style=flat-square&logo=mysql&logoColor=white)
 
-**구현 코드** · [로그인](https://github.com/Team-Wego/SeolStudy-BE/commit/27cbbb5ee1cc2473a28f477f6abf3584b4fe002a) · [회원 정보 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/f63ebabc3c185553d3d2e0e81a2a4efa2300cd30) · [학생별 메모 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/a9da4c0c716d41bb87ae3d161b06cff50558124e)
+**직접 구현한 API** · [로그인](https://github.com/Team-Wego/SeolStudy-BE/commit/27cbbb5ee1cc2473a28f477f6abf3584b4fe002a) · [회원 정보 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/f63ebabc3c185553d3d2e0e81a2a4efa2300cd30) · [학생별 메모 조회·수정](https://github.com/Team-Wego/SeolStudy-BE/commit/a9da4c0c716d41bb87ae3d161b06cff50558124e)
 
 </td>
 </tr>
